@@ -21,7 +21,11 @@ public class Rabbit
     private static final int MAX_LITTER_SIZE = 4;
     // A shared random number generator to control breeding.
     private static final Random rand = Randomizer.getRandom();
-    // tester copy: edited for exercise 10.10
+    
+    // tester copy: edited for exercise 10.10, merged with Bob's version
+    
+    
+    
     // Individual characteristics (instance fields).
     
     // The rabbit's age.
